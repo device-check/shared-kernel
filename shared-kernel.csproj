@@ -18,8 +18,4 @@
 	
   </PropertyGroup>
 
-  <ItemGroup>
-    <Folder Include="Exceptions\InfrastructureLayerExceptions\" />
-  </ItemGroup>
-
 </Project>
