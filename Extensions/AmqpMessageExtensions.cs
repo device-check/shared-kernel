@@ -57,5 +57,21 @@ namespace shared_kernel.Extensions
                 "device-check.os-agent" => AmqpMessageSource.device_check_os_agent                
             };
         }
+
+        public static string ToIdentifier(this AmqpSpecVersion version)
+        {
+            return version switch 
+            { 
+                AmqpSpecVersion.V1_0_0 => "1.0.0" 
+            };
+        }
+
+        public static AmqpSpecVersion ToAmqpSpecVersion(this string version)
+        {
+            return version switch
+            {
+                "1.0.0" => AmqpSpecVersion.V1_0_0                
+            };
+        }
     }
 }
