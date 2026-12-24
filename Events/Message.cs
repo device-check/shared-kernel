@@ -15,5 +15,10 @@ namespace shared_kernel.Events
         public string? Subject { get; init; }
         public required DateTimeOffset Time { get; init; }
         public required T Data { get; set; }
+
+        public Message(Guid id, AmqpMessageSource source, )
+        {
+
+        }
     }
 }

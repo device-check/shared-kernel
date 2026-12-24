@@ -7,7 +7,7 @@
     <Nullable>enable</Nullable>
 
 	<PackageId>device-check.shared-kernel</PackageId>
-	<Version>1.1.1</Version>
+	<Version>1.2.0</Version>
 	<Title>DeviceCheck Shared Kernel</Title>
 	<Authors>Rafael Ruan</Authors>
 	<Company>DeviceCheck</Company>
