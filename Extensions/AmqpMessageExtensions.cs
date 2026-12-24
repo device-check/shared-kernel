@@ -1,4 +1,4 @@
-﻿using shared_kernel.Events;
+﻿using shared_kernel.Messaging.Amqp;
 
 namespace shared_kernel.Extensions
 {
@@ -32,7 +32,7 @@ namespace shared_kernel.Extensions
             };
         }
 
-        public static AmqpMessageType? ToAmqpMessageType(this string amqpMessageType)
+        public static AmqpMessageType ToAmqpMessageType(this string amqpMessageType)
         {
             return amqpMessageType switch
             {
@@ -45,20 +45,16 @@ namespace shared_kernel.Extensions
                 "devicehealth.mousearrived" => AmqpMessageType.DeviceHealthMouseArrived,
                 "devicehealth.mouseremoved" => AmqpMessageType.DeviceHealthMouseRemoved,
                 "devicehealth.displayarrived" => AmqpMessageType.DeviceHealthDisplayArrivied,
-                "devicehealth.displayremoved" => AmqpMessageType.DeviceHealthDisplayRemoved,
-
-                _ => null
+                "devicehealth.displayremoved" => AmqpMessageType.DeviceHealthDisplayRemoved               
             };
         }
 
-        public static AmqpMessageSource? ToAmqpMessageSource(this string routingKey)
+        public static AmqpMessageSource ToAmqpMessageSource(this string routingKey)
         {
             return routingKey switch
             {
                 "device-check.computer-management" => AmqpMessageSource.device_check_computer_management,
-                "device-check.os-agent" => AmqpMessageSource.device_check_os_agent,
-
-                _ => null
+                "device-check.os-agent" => AmqpMessageSource.device_check_os_agent                
             };
         }
     }

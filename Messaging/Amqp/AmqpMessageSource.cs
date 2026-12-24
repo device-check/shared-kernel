@@ -1,4 +1,4 @@
-﻿namespace shared_kernel.Events
+﻿namespace shared_kernel.Messaging.Amqp
 {
     public enum AmqpMessageSource
     {
