@@ -11,7 +11,8 @@ namespace shared_kernel.Messaging.Amqp
             Converters =
             {
                 new AmqpMessageSourceConverter(),
-                new AmqpMessageTypeConverter()
+                new AmqpMessageTypeConverter(),
+                new AmqpSpecVersionConverter()
             }
         };
 
